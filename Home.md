@@ -23,5 +23,17 @@ Welcome to the cs56-games-rock-paper-scissors wiki!
 either player gets three in a row, a tie is declared.  
 ![](http://i.imgur.com/2krgqty.jpg)
 
+#### Playing Rock-Paper-Scissors
+
+1. Rock-paper-scissors is a single player game where the user plays against the computer. When selected from the Home Screen, this interface will pop up.  
+![](http://i.imgur.com/7B8GJ3b.jpg)
+
+2. The user can select their Pokemon (Bulbasaur, Squirtle, or Charmander) from the bottom left to act as their rock, paper, or scissors. The computer simultaneously selects their own Pokemon randomly to play.
+
+3. Bulbasaur beats Squirtle. Squirtle beats Charmander. Charmander beats Bulbasaur. 
+
+4. The outcome of the game will be printed on the central text box, and the players stats (Wins, Losses, Ties, Games Played) are documented on the bottom of the screen.
+![](http://i.imgur.com/rfJGuJZ.png)
+
 # Code Documentation
 
