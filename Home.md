@@ -7,7 +7,7 @@ Welcome to the cs56-games-rock-paper-scissors wiki!
 2. You will be presented with the main menu where you can select a game mode.
 ![](http://i.imgur.com/qDigMC5.jpg)
    
-#### Playing Tic Tac Toe
+#### Playing Tic-Tac-Toe
 
 1. Player 1 selects their game piece, from either Bulbasaur, Squirtle, or Charmander. In this case, Player 1 selects Charmander.
 ![](http://i.imgur.com/h5i4VaL.jpg)
