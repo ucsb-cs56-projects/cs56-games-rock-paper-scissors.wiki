@@ -9,6 +9,8 @@ Welcome to the cs56-games-rock-paper-scissors wiki!
    
 #### Playing Tic-Tac-Toe
 
+![](http://i.imgur.com/lVaMkEt.png)
+
 1. Player 1 selects their game piece, from either Bulbasaur, Squirtle, or Charmander. In this case, Player 1 selects Charmander.
 ![](http://i.imgur.com/h5i4VaL.jpg)
 
@@ -24,6 +26,8 @@ either player gets three in a row, a tie is declared.
 ![](http://i.imgur.com/2krgqty.jpg)
 
 #### Playing Rock-Paper-Scissors
+
+![](http://i.imgur.com/X0VDCM5.png)
 
 1. Rock-paper-scissors is a single player game where the user plays against the computer. When selected from the Home Screen, this interface will pop up.  
 ![](http://i.imgur.com/7B8GJ3b.jpg)
