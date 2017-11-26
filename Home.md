@@ -9,7 +9,6 @@ Welcome to the cs56-games-rock-paper-scissors wiki!
    
 #### Playing Tic-Tac-Toe
 
-![](http://i.imgur.com/lVaMkEt.png)
 ![](file:///C:/Users/delin/Desktop/1.png)
 
 1. Player 1 selects their game piece, from either Bulbasaur, Squirtle, or Charmander. In this case, Player 1 selects Charmander.
