@@ -12,7 +12,7 @@ Welcome to the cs56-games-rock-paper-scissors wiki!
 ![](https://i.imgur.com/MnQxK15.png)
 
 1. Player 1 selects their game piece, from either Bulbasaur, Squirtle, , Pikachu, or Charmander. In this case, Player 1 selects Pikachu.
-![](https://i.imgur.com/KWTLddi.png)
+![](https://i.imgur.com/TmQTVrD.png)
 
 2. Player 2 then selects their game piece from the remaining pieces. Here they chose Bulbasaur.
 ![](http://i.imgur.com/8jP7SRC.jpg)
