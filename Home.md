@@ -15,7 +15,7 @@ Welcome to the cs56-games-rock-paper-scissors wiki!
 ![](https://i.imgur.com/TmQTVrD.png)
 
 2. Player 2 then selects their game piece from the remaining pieces. Here they chose Bulbasaur.
-![](http://i.imgur.com/8jP7SRC.jpg)
+![](https://i.imgur.com/kLOmk9F.png)
 
 3. A blank game board is presented. Players take turns placing their pieces, with Player 1 going first. Each piece will make its respective Pokemon "cry" when placed.  
 ![](http://i.imgur.com/XjD5ydT.jpg)
