@@ -20,10 +20,10 @@ Welcome to the cs56-games-rock-paper-scissors wiki!
 3. Player 2 enters name.
 ![](https://i.imgur.com/kVp7n4V.png)
 
-4. Player 1 selects their game piece, from either Bulbasaur, Squirtle, , Pikachu, or Charmander. In this case, Player 1 selects Pikachu.
+4. Player 1 selects their game piece, from either Bulbasaur, Squirtle, Pikachu, or Charmander. In this case, Player 1 selects Pikachu.
 ![](https://i.imgur.com/gma96ru.png)
 
-5. Player 2 then selects their game piece from the remaining pieces. Here they chose Bulbasaur.
+5. Player 2 then selects their game piece from the remaining pieces. Here they chose Charmander.
 ![](https://i.imgur.com/oCwP0BB.png)
 
 6. choose to play with a computer.
@@ -32,8 +32,8 @@ Welcome to the cs56-games-rock-paper-scissors wiki!
 7. Player selects difficulty.
 ![](https://i.imgur.com/V6Iano1.png)
 
-8. Player selects their game piece, from either Bulbasaur, Squirtle, , Pikachu, or Charmander. In this case, Player selects Pikachu.
-![](https://i.imgur.com/TmQTVrD.png)
+8. Player selects their game piece, from either Bulbasaur, Squirtle, Pikachu, or Charmander. In this case, Player selects Pikachu.
+![](https://i.imgur.com/gma96ru.png)
 
 9. A blank game board is presented. Players take turns placing their pieces, with Player 1 going first. Each piece will make its respective Pokemon "cry" when placed.  
 ![](https://i.imgur.com/gsCrBTX.png)
