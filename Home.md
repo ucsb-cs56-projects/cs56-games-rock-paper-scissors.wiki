@@ -26,19 +26,22 @@ Welcome to the cs56-games-rock-paper-scissors wiki!
 5. Player 2 then selects their game piece from the remaining pieces. Here they chose Bulbasaur.
 ![](https://i.imgur.com/kLOmk9F.png)
 
-4. choose to play with a computer.
+6. choose to play with a computer.
+![](https://i.imgur.com/jeMjkmx.png)
 
+7. Player selects difficulty.
+![](https://i.imgur.com/V6Iano1.png)
 
-5. Player selects their game piece, from either Bulbasaur, Squirtle, , Pikachu, or Charmander. In this case, Player selects Pikachu.
+8. Player selects their game piece, from either Bulbasaur, Squirtle, , Pikachu, or Charmander. In this case, Player selects Pikachu.
+![](https://i.imgur.com/TmQTVrD.png)
 
+9. A blank game board is presented. Players take turns placing their pieces, with Player 1 going first. Each piece will make its respective Pokemon "cry" when placed.  
+![](https://i.imgur.com/gsCrBTX.png)
+![](https://i.imgur.com/ua0yaZL.png)
 
-6. A blank game board is presented. Players take turns placing their pieces, with Player 1 going first. Each piece will make its respective Pokemon "cry" when placed.  
-![](http://i.imgur.com/XjD5ydT.jpg)
-![](http://i.imgur.com/NBk6c2a.jpg])
-
-4. A player wins when he or she successfully places three pieces in a row. If the game board fills up before
+10. A player wins when he or she successfully places three pieces in a row. If the game board fills up before
 either player gets three in a row, a tie is declared.  
-![](http://i.imgur.com/2krgqty.jpg)
+![](https://i.imgur.com/9sEEgY1.png)
 
 #### Playing Rock-Paper-Scissors
 
