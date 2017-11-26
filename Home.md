@@ -5,7 +5,6 @@ Welcome to the cs56-games-rock-paper-scissors wiki!
 1. Run the program with ant using the command `ant run`, or using an IDE of your choice. You will want to run the `main()` function from the RunGame.java class.
 
 2. You will be presented with the main menu where you can select a game mode.
-![](http://i.imgur.com/qDigMC5.jpg)
 ![](http://i.imgur.com/OhkItzG.png)
    
 #### Playing Tic-Tac-Toe
