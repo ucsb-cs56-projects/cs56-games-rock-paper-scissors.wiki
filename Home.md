@@ -6,7 +6,7 @@ Welcome to the cs56-games-rock-paper-scissors wiki!
 
 2. You will be presented with the main menu where you can select a game mode.
 ![](http://i.imgur.com/qDigMC5.jpg)
-![](https://imgur.com/a/xXA1N)
+![](http://i.imgur.com/OhkItzG.png)
    
 #### Playing Tic-Tac-Toe
 
